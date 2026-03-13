@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "40816927950",
+    "project_id": "eshartak",
+    "storage_bucket": "eshartak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40816927950:android:ae4021bd7647c54f25dc9f",
+        "android_client_info": {
+          "package_name": "com.example.eshartak"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "40816927950-562b9ke5o2g2dsj8l884al6a3spv0429.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.eshartak",
+            "certificate_hash": "fa17ec1152b20c6d29c380758e8af8a1ddf99350"
+          }
+        },
+        {
+          "client_id": "40816927950-41d6ilf48fq567tmvocoe666mrddtbg2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhOdsBXOGKfuxur-QBZVrKvp98k1Oypm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "40816927950-41d6ilf48fq567tmvocoe666mrddtbg2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "40816927950-g0is6gm7l5q4s5gr2ti3kd8cgpbkgcea.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.eshartak"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
